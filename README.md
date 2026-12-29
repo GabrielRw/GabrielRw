@@ -49,3 +49,24 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
+
+## Projects 🎯
+
+* 🕯️ [Keeper of Light](https://github.com/GabrielRw/keeper-of-light) private macOS journal that answers from your own words with a small local model and 22 evaluation experiments using `rust`, `tauri`, and `llama.cpp`
+* 📈 [Local ASO](https://github.com/GabrielRw/Local-ASO) free local first App Store Optimization tool, MCP server, and native Mac app across 69 markets using `python`, `react`, `tauri`, and `sqlite`
+* 🎺 [Timestral Musicality](https://github.com/GabrielRw/timestral-musicality) expressive musicality experiments fine tuning Mistral Timestral 5M on piano and trumpet performances using `python` and `pytorch`
+* 🎼 [sheet2midi](https://github.com/GabrielRw/sheet2midi) converts sheet music (PDF, images, MusicXML, MXL) into expressive SMF Type 1 rich MIDI using `python`
+* 💰 [Ledger OSS](https://github.com/GabrielRw/ledger-oss) self hosted revenue, expenses, and partner splits tracker for indie app makers (Stripe and RevenueCat) using `nextjs`, `typescript`, `drizzle`, and `postgresql`
+* 💓 [PurrBPM](https://github.com/GabrielRw/purrbpm) calm native macOS live heart rate and BPM display for Bluetooth fitness accessories using `swift` and `swiftui`
+* 🔒 [Intent Lock](https://github.com/GabrielRw/chrome-intent) privacy first Chrome extension that keeps you focused on your current goal using local browser AI with `typescript` and `transformers.js`
+* 🎵 [TrumpetRank MCP](https://github.com/GabrielRw/trumpetrank-mcp) public MCP server to search 550+ trumpet exercises and look up valve fingerings using `mcp`
+* 💡 [KelvinLab MCP](https://github.com/GabrielRw/kelvinlab-mcp) free EU LED light bulb photometric MCP server and MCP App covering 334 EPREL verified bulbs using `mcp`
+* 📊 [Next GA4 Dashboard](https://github.com/GabrielRw/next-ga4-dashboard) self hosted Google Analytics 4 dashboard generator for Next.js apps using `nextjs` and `typescript`
+* ✨ FreeAstroAPI SDKs & Plugins: official SDKs in [TypeScript](https://github.com/GabrielRw/freeastroapi-typescript-sdk), [Python](https://github.com/GabrielRw/freeastroapi-python-sdk), [Rust](https://github.com/GabrielRw/freeastroapi-rust-sdk), [Go](https://github.com/GabrielRw/freeastroapi-go-sdk), [PHP](https://github.com/GabrielRw/freeastroapi-php-sdk), [.NET](https://github.com/GabrielRw/freeastroapi-dotnet-sdk), and [Dart](https://github.com/GabrielRw/freeastroapi-dart-sdk), plus MCP plugins for [Claude](https://github.com/GabrielRw/freeastroapi-claude-plugin) and [Antigravity](https://github.com/GabrielRw/freeastroapi-antigravity-plugin)
+* 🧭 [Open Source BaZi Calculator](https://github.com/GabrielRw/bazi-calculator) Chinese astrology (Four Pillars of Destiny) calculator with true solar time and AI insights using `nextjs` and `typescript`
+* 💞 [Open Synastry](https://github.com/GabrielRw/opensynastry) open source frontend for astrological synastry compatibility analysis using `nextjs` and `typescript`
+* 🌙 [Daily Horoscope](https://github.com/GabrielRw/horoscope) open source daily horoscope web app with detailed aspect explanations using `nextjs`, `typescript`, and `tailwindcss`
+* 🤖 [Simple MCP Astro Bot](https://github.com/GabrielRw/freeastroapi-MCP-web-astro-bot) reusable Next.js astrology chat component grounded in FreeAstroAPI MCP tools using `nextjs` and `typescript`
+* 💬 [Astrology Messaging Starter Kit](https://github.com/GabrielRw/telegram-astrology-bot) open source Telegram and WhatsApp astrology bot starter with natal chart generation using `nodejs` and `javascript`
+* 🪐 [Astro Rings](https://github.com/GabrielRw/astrology-avatars) deterministic browser astrology avatar generator exporting SVG and PNG profile seals using `html` and `svg`
+* 🔭 [French Ephemeris](https://github.com/GabrielRw/frencheph) French ephemeris astronomical source code release by FreeAstroAPI
