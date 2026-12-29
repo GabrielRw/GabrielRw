@@ -1,8 +1,7 @@
 <h1 align="center">Hi, I'm Gabriel</h1>
 
 <p align="center">
-  Designer, developer, and independent builder based in France.<br />
-  I build local first macOS apps, web tools, developer APIs, MCP servers, and music AI experiments.
+  Worked as a woodworker and UI UX designer. Now making my own SaaS, mobile apps, Developer APIs, and AI experiments.
 </p>
 
 <h2 align="center">Technology Stack</h2>
