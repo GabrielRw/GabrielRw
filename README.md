@@ -1,7 +1,8 @@
 <h1 align="center">Hi, I'm Gabriel</h1>
 
 <p align="center">
-  Worked as a woodworker and UI UX designer. Now building production SaaS, desktop and mobile apps, developer APIs, and applied AI.
+  Worked as a woodworker and UI UX designer. Now building and running a live SaaS, desktop and mobile apps, developer APIs, and applied AI.<br />
+  Focused on clear systems and reducing complexity.
 </p>
 
 <h2 align="center">Technology Stack</h2>
