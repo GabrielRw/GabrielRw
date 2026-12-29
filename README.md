@@ -30,6 +30,8 @@
 
 ## Selected Projects 🎯
 
+* 🧀 [Cheesestral](https://github.com/GabrielRw/Cheesestral) ([v0.1.0](https://github.com/GabrielRw/Cheesestral/releases/tag/v0.1.0)) local offline cheese cave and cold storage intelligence engine with Mistral `Timestral` forecasting, CT clamp diagnostics, HACCP PDFs, and optional `Pixtral 12B` rind inspection using `python`, `pytorch`, `fastapi`, and `sqlite`
+* ⚡ [timestral-ops](https://github.com/GabrielRw/timestral-ops) Apache 2.0 extension library bringing zero shot bidirectional probabilistic imputation and closed form few shot classification (A100 GPU benchmarked against `TS-ICL-v2` and `MiniROCKET`) to frozen Mistral `Timestral` using `python`, `pytorch`, and `scipy`
 * 🌊 [Chat'eau](https://github.com/GabrielRw/chateau) ([Live App](https://chateau-pesnjbgxqrsnjhtddzdah4.streamlit.app/)) seamless 1 to 90 day river flow and drought forecasting across 654 French gauging stations using `Timestral`, `Regional LSTM`, `python`, `pytorch`, and `streamlit`
 * 🕯️ [Keeper of Light](https://github.com/GabrielRw/keeper-of-light) private macOS journal powered by local models with 22 empirical evaluation experiments (LongMemEval S benchmark comparing `Ministral 3 8B` and `Qwen3.5`) using `rust`, `tauri`, and `llama.cpp`
 * 🎺 [Timestral Musicality](https://github.com/GabrielRw/timestral-musicality) expressive musicality experiments fine tuning Mistral `Timestral 5M` on piano and trumpet performances using `python` and `pytorch`
