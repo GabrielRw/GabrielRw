@@ -53,6 +53,7 @@
 ## Projects 🎯
 
 * 🕯️ [Keeper of Light](https://github.com/GabrielRw/keeper-of-light) private macOS journal that answers from your own words with a small local model and 22 evaluation experiments using `rust`, `tauri`, and `llama.cpp`
+* 🌊 [Chat'eau](https://github.com/GabrielRw/chateau) 1 to 90 day river flow and drought forecasting across 654 French gauging stations with a live map and multi model benchmarks using `python`, `pytorch`, and `streamlit`
 * 📈 [Local ASO](https://github.com/GabrielRw/Local-ASO) free local first App Store Optimization tool, MCP server, and native Mac app across 69 markets using `python`, `react`, `tauri`, and `sqlite`
 * 🎺 [Timestral Musicality](https://github.com/GabrielRw/timestral-musicality) expressive musicality experiments fine tuning Mistral Timestral 5M on piano and trumpet performances using `python` and `pytorch`
 * 🎼 [sheet2midi](https://github.com/GabrielRw/sheet2midi) converts sheet music (PDF, images, MusicXML, MXL) into expressive SMF Type 1 rich MIDI using `python`
