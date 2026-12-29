@@ -5,15 +5,6 @@
   I build local first macOS apps, web tools, developer APIs, MCP servers, and music AI experiments.
 </p>
 
-<p align="center">
-  <a href="https://www.gabrielnaulleau.com/">
-    <img src="https://img.shields.io/badge/Website-gabrielnaulleau.com-111827?style=flat-square&logo=safari&logoColor=white" alt="Website" />
-  </a>
-  <a href="https://x.com/GabrielNolo">
-    <img src="https://img.shields.io/badge/X-@GabrielNolo-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
-  </a>
-</p>
-
 <h2 align="center">Technology Stack</h2>
 
 <p align="center">
